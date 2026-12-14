@@ -9,11 +9,17 @@ Objetivo: Desarrollar un programa interactivo en Python que permita al usuario j
 
 FUNCIONES PRINCIPALES
 
-Utiliza herramientas para generar elecciones aleatorias y establecer pausas durante la ejecución del juego.
+1.Utiliza herramientas para generar elecciones aleatorias y establecer pausas durante la ejecución del juego.
 
-Uso de tupla, llamada opciones se almacenan las tres opciones disponibles: piedra, papel y tijera.
+2.Uso de tupla, llamada opciones se almacenan las tres opciones disponibles: piedra, papel y tijera.
 
-Muestra un título de bienvenida
+3.Muestra un título de bienvenida
 
-Usa ciclos, lo que permite repetir las partidas mientras el usuario desee continuar jugando.
+4.Usa ciclos, lo que permite repetir las partidas mientras el usuario desee continuar jugando.
 
+LIMITACIONES: 
+
+Limitado a solo partidas unicas, no lleva la cuenta de tiodas las partidas.
+
+
+Se utilizo visual estudio code, con PYTHON 
